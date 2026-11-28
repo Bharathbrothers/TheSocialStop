@@ -34,10 +34,10 @@ export const BLOG_CONFIG: BlogConfig = {
   publicationTagline: "Curated essays, cultural commentary, and ideas at the intersection of technology and society.",
   authorName: "Bharath Sathuri",
   authorEmail: "bharathsathuri@gmail.com",
-  authorBio: "Writer, engineer, and editor at The Social Stop.",
-  authorAvatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=256&h=256&q=80",
+  authorBio: "Writer, Engineer, and Editor at The Social Stop.",
+  authorAvatar: "https://avatars.githubusercontent.com/u/24895239?v=4",
   // You can paste your Google Apps Script URL here or set VITE_APPS_SCRIPT_URL in your environment:
   appsScriptUrl: (import.meta.env.VITE_APPS_SCRIPT_URL as string) || "",
   spreadsheetId: (import.meta.env.VITE_SPREADSHEET_ID as string) || "",
-  defaultPasskey: "writer2026"
+  defaultPasskey: ""
 };
